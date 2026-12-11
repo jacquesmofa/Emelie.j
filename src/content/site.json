@@ -1,0 +1,179 @@
+{
+  "name": "Emelie.j",
+  "tagline": {
+    "en": "Couture for her and for him. Heritage, classic, evening.",
+    "fr": "La couture pour elle et pour lui. Héritage, classique, soirée."
+  },
+  "url": "https://emelie-j.jacquesmofa.workers.dev",
+  "base": {
+    "en": "Designed in Brampton, Canada · Shipped worldwide",
+    "fr": "Créé à Brampton, au Canada · Livré dans le monde entier"
+  },
+  "contact": {
+    "email": "Emelie.jemelie.j@gmail.com",
+    "phone": "",
+    "whatsapp": ""
+  },
+  "socials": [],
+  "forms": {
+    "web3formsKey": ""
+  },
+  "currency": "CAD",
+  "currencies": [
+    {
+      "code": "CAD",
+      "symbol": "CA$",
+      "rate": 1
+    },
+    {
+      "code": "USD",
+      "symbol": "US$",
+      "rate": 0.73
+    },
+    {
+      "code": "EUR",
+      "symbol": "€",
+      "rate": 0.67
+    },
+    {
+      "code": "GBP",
+      "symbol": "£",
+      "rate": 0.57
+    }
+  ],
+  "shipping": {
+    "freeOver": 250,
+    "zones": [
+      {
+        "id": "CA",
+        "name": {
+          "en": "Canada",
+          "fr": "Canada"
+        },
+        "countries": [
+          "CA"
+        ],
+        "rate": 15,
+        "days": {
+          "en": "3–7 business days",
+          "fr": "3 à 7 jours ouvrables"
+        }
+      },
+      {
+        "id": "US",
+        "name": {
+          "en": "United States",
+          "fr": "États-Unis"
+        },
+        "countries": [
+          "US"
+        ],
+        "rate": 25,
+        "days": {
+          "en": "5–10 business days",
+          "fr": "5 à 10 jours ouvrables"
+        }
+      },
+      {
+        "id": "EU",
+        "name": {
+          "en": "Europe & UK",
+          "fr": "Europe et Royaume-Uni"
+        },
+        "countries": [
+          "GB",
+          "FR",
+          "BE",
+          "DE",
+          "NL",
+          "IT",
+          "ES",
+          "PT",
+          "IE",
+          "CH",
+          "AT",
+          "SE",
+          "NO",
+          "DK",
+          "FI",
+          "LU",
+          "PL"
+        ],
+        "rate": 45,
+        "days": {
+          "en": "7–14 business days",
+          "fr": "7 à 14 jours ouvrables"
+        }
+      },
+      {
+        "id": "AF",
+        "name": {
+          "en": "Africa",
+          "fr": "Afrique"
+        },
+        "countries": [
+          "NG",
+          "GH",
+          "CM",
+          "CI",
+          "SN",
+          "KE",
+          "ZA",
+          "RW",
+          "TG",
+          "BJ",
+          "GA",
+          "CD"
+        ],
+        "rate": 55,
+        "days": {
+          "en": "10–21 business days",
+          "fr": "10 à 21 jours ouvrables"
+        }
+      },
+      {
+        "id": "WW",
+        "name": {
+          "en": "Rest of the world",
+          "fr": "Reste du monde"
+        },
+        "countries": [
+          "AU",
+          "NZ",
+          "AE",
+          "SA",
+          "QA",
+          "JP",
+          "SG",
+          "HK",
+          "BR",
+          "MX",
+          "JM",
+          "TT",
+          "BB",
+          "HT"
+        ],
+        "rate": 55,
+        "days": {
+          "en": "10–21 business days",
+          "fr": "10 à 21 jours ouvrables"
+        }
+      }
+    ]
+  },
+  "returnsDays": 14,
+  "announcements": [
+    {
+      "en": "Free shipping in Canada over CA$250",
+      "fr": "Livraison gratuite au Canada dès 250 $ CA"
+    },
+    {
+      "en": "Worldwide delivery · Secure checkout",
+      "fr": "Livraison dans le monde entier · Paiement sécurisé"
+    },
+    {
+      "en": "Made-to-measure on request",
+      "fr": "Sur mesure sur demande"
+    }
+  ]
+}

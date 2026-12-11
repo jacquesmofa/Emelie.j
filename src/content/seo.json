@@ -1,0 +1,301 @@
+{
+ "site": {
+  "name": "Emelie.j",
+  "short": "Emelie.j",
+  "url": "https://emelie-j.jacquesmofa.workers.dev",
+  "description": "Gowns, suits, agbada, kaftans, His & Hers sets and VIP couture by Emelie.j. Designed in Canada, shipped worldwide, with made to measure on request.",
+  "image": "/social/emelie-j-share.jpg",
+  "imageAlt": "Emelie.j: couture for her and for him",
+  "locale": "en_CA",
+  "localeAlternate": [
+   "fr_CA"
+  ]
+ },
+ "pages": [
+  {
+   "path": "/",
+   "lang": "en-CA",
+   "locale": "en_CA",
+   "alternate": {
+    "lang": "fr-CA",
+    "path": "/fr"
+   },
+   "title": "Emelie.j | Couture for Her and Him · Heritage, Classic, Evening",
+   "description": "Gowns, suits, agbada, kaftans, His & Hers sets and VIP couture by Emelie.j. Designed in Canada, shipped worldwide, with made to measure on request."
+  },
+  {
+   "path": "/fr",
+   "lang": "fr-CA",
+   "locale": "fr_CA",
+   "alternate": {
+    "lang": "en-CA",
+    "path": "/"
+   },
+   "title": "Emelie.j | Couture pour elle et lui · Héritage, classique, soirée",
+   "description": "Robes, costumes, agbadas, caftans, ensembles pour lui et elle et couture VIP par Emelie.j. Imaginé au Canada, livré dans le monde entier, sur mesure sur demande."
+  },
+  {
+   "path": "/shop",
+   "lang": "en-CA",
+   "locale": "en_CA",
+   "alternate": {
+    "lang": "fr-CA",
+    "path": "/fr/boutique"
+   },
+   "title": "Shop the collection | Emelie.j",
+   "description": "Women, men, His & Hers and accessories: heritage prints, classic tailoring, evening gowns and VIP couture. Sizes XS to 4XL.",
+   "image": "https://images.pexels.com/photos/10698019/pexels-photo-10698019.jpeg"
+  },
+  {
+   "path": "/fr/boutique",
+   "lang": "fr-CA",
+   "locale": "fr_CA",
+   "alternate": {
+    "lang": "en-CA",
+    "path": "/shop"
+   },
+   "title": "La boutique | Emelie.j",
+   "description": "Femme, homme, pour lui et elle, accessoires : imprimés héritage, tailleur classique, robes du soir et couture VIP. Du XS au 4XL.",
+   "image": "https://images.pexels.com/photos/10698019/pexels-photo-10698019.jpeg"
+  },
+  {
+   "path": "/lookbook",
+   "lang": "en-CA",
+   "locale": "en_CA",
+   "alternate": {
+    "lang": "fr-CA",
+    "path": "/fr/lookbook"
+   },
+   "title": "Lookbook | Emelie.j",
+   "description": "The season edit from Emelie.j: heritage prints, classic tailoring and evening silhouettes.",
+   "image": "https://images.pexels.com/photos/29487233/pexels-photo-29487233.jpeg"
+  },
+  {
+   "path": "/fr/lookbook",
+   "lang": "fr-CA",
+   "locale": "fr_CA",
+   "alternate": {
+    "lang": "en-CA",
+    "path": "/lookbook"
+   },
+   "title": "Lookbook | Emelie.j",
+   "description": "L’édition de saison Emelie.j : imprimés héritage, tailleur classique et silhouettes du soir.",
+   "image": "https://images.pexels.com/photos/29487233/pexels-photo-29487233.jpeg"
+  },
+  {
+   "path": "/about",
+   "lang": "en-CA",
+   "locale": "en_CA",
+   "alternate": {
+    "lang": "fr-CA",
+    "path": "/fr/a-propos"
+   },
+   "title": "About the house | Emelie.j",
+   "description": "Emelie.j is a fashion house for women and men: class, quality and pieces for the moments that matter."
+  },
+  {
+   "path": "/fr/a-propos",
+   "lang": "fr-CA",
+   "locale": "fr_CA",
+   "alternate": {
+    "lang": "en-CA",
+    "path": "/about"
+   },
+   "title": "La maison | Emelie.j",
+   "description": "Emelie.j est une maison de mode pour femmes et hommes : classe, qualité et pièces pour les moments qui comptent."
+  },
+  {
+   "path": "/made-to-measure",
+   "lang": "en-CA",
+   "locale": "en_CA",
+   "alternate": {
+    "lang": "fr-CA",
+    "path": "/fr/sur-mesure"
+   },
+   "title": "Made to measure | Emelie.j",
+   "description": "Any piece, or your own design, made to your measurements for weddings, galas and special days. Request a quote."
+  },
+  {
+   "path": "/fr/sur-mesure",
+   "lang": "fr-CA",
+   "locale": "fr_CA",
+   "alternate": {
+    "lang": "en-CA",
+    "path": "/made-to-measure"
+   },
+   "title": "Sur mesure | Emelie.j",
+   "description": "Toute pièce, ou votre propre création, réalisée à vos mesures pour mariages, galas et grands jours. Demandez un devis."
+  },
+  {
+   "path": "/size-guide",
+   "lang": "en-CA",
+   "locale": "en_CA",
+   "alternate": {
+    "lang": "fr-CA",
+    "path": "/fr/guide-des-tailles"
+   },
+   "title": "Size guide | Emelie.j",
+   "description": "Women and men size charts in inches and centimetres, with how to measure yourself."
+  },
+  {
+   "path": "/fr/guide-des-tailles",
+   "lang": "fr-CA",
+   "locale": "fr_CA",
+   "alternate": {
+    "lang": "en-CA",
+    "path": "/size-guide"
+   },
+   "title": "Guide des tailles | Emelie.j",
+   "description": "Tableaux des tailles femme et homme en pouces et centimètres, et comment prendre vos mesures."
+  },
+  {
+   "path": "/shipping-returns",
+   "lang": "en-CA",
+   "locale": "en_CA",
+   "alternate": {
+    "lang": "fr-CA",
+    "path": "/fr/livraison-retours"
+   },
+   "title": "Shipping & returns | Emelie.j",
+   "description": "Worldwide shipping from Canada with tracking, delivery times by region, and our returns policy."
+  },
+  {
+   "path": "/fr/livraison-retours",
+   "lang": "fr-CA",
+   "locale": "fr_CA",
+   "alternate": {
+    "lang": "en-CA",
+    "path": "/shipping-returns"
+   },
+   "title": "Livraison et retours | Emelie.j",
+   "description": "Livraison mondiale depuis le Canada avec suivi, délais par région et politique de retour."
+  },
+  {
+   "path": "/faq",
+   "lang": "en-CA",
+   "locale": "en_CA",
+   "alternate": {
+    "lang": "fr-CA",
+    "path": "/fr/faq"
+   },
+   "title": "Questions | Emelie.j",
+   "description": "Payment, currency, invoices, delivery, made to measure and care: answers to common questions."
+  },
+  {
+   "path": "/fr/faq",
+   "lang": "fr-CA",
+   "locale": "fr_CA",
+   "alternate": {
+    "lang": "en-CA",
+    "path": "/faq"
+   },
+   "title": "Questions | Emelie.j",
+   "description": "Paiement, devise, factures, livraison, sur-mesure et entretien : réponses aux questions fréquentes."
+  },
+  {
+   "path": "/contact",
+   "lang": "en-CA",
+   "locale": "en_CA",
+   "alternate": {
+    "lang": "fr-CA",
+    "path": "/fr/contact"
+   },
+   "title": "Contact | Emelie.j",
+   "description": "Write to Emelie.j for sizing advice, orders, gifts and special events, in English or French."
+  },
+  {
+   "path": "/fr/contact",
+   "lang": "fr-CA",
+   "locale": "fr_CA",
+   "alternate": {
+    "lang": "en-CA",
+    "path": "/contact"
+   },
+   "title": "Contact | Emelie.j",
+   "description": "Écrivez à Emelie.j pour des conseils de taille, une commande, un cadeau ou un événement, en français ou en anglais."
+  },
+  {
+   "path": "/privacy",
+   "lang": "en-CA",
+   "locale": "en_CA",
+   "alternate": {
+    "lang": "fr-CA",
+    "path": "/fr/confidentialite"
+   },
+   "title": "Privacy | Emelie.j",
+   "description": "How Emelie.j handles your information."
+  },
+  {
+   "path": "/fr/confidentialite",
+   "lang": "fr-CA",
+   "locale": "fr_CA",
+   "alternate": {
+    "lang": "en-CA",
+    "path": "/privacy"
+   },
+   "title": "Confidentialité | Emelie.j",
+   "description": "Comment Emelie.j traite vos informations."
+  },
+  {
+   "path": "/terms",
+   "lang": "en-CA",
+   "locale": "en_CA",
+   "alternate": {
+    "lang": "fr-CA",
+    "path": "/fr/conditions"
+   },
+   "title": "Terms of sale | Emelie.j",
+   "description": "Prices, orders and terms of sale at Emelie.j."
+  },
+  {
+   "path": "/fr/conditions",
+   "lang": "fr-CA",
+   "locale": "fr_CA",
+   "alternate": {
+    "lang": "en-CA",
+    "path": "/terms"
+   },
+   "title": "Conditions de vente | Emelie.j",
+   "description": "Prix, commandes et conditions de vente chez Emelie.j."
+  },
+  {
+   "path": "/cart",
+   "title": "Your bag | Emelie.j",
+   "noindex": true,
+   "lang": "en-CA"
+  },
+  {
+   "path": "/fr/panier",
+   "title": "Votre panier | Emelie.j",
+   "noindex": true,
+   "lang": "fr-CA",
+   "locale": "fr_CA"
+  },
+  {
+   "path": "/wishlist",
+   "title": "Wishlist | Emelie.j",
+   "noindex": true,
+   "lang": "en-CA"
+  },
+  {
+   "path": "/fr/favoris",
+   "title": "Favoris | Emelie.j",
+   "noindex": true,
+   "lang": "fr-CA",
+   "locale": "fr_CA"
+  },
+  {
+   "path": "/checkout/success",
+   "title": "Thank you | Emelie.j",
+   "noindex": true,
+   "lang": "en-CA"
+  },
+  {
+   "path": "/fr/commande/merci",
+   "title": "Merci | Emelie.j",
+   "noindex": true,
+   "lang": "fr-CA",
+   "locale": "fr_CA"
+  }
+ ]
+}

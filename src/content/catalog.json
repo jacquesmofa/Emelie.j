@@ -1,0 +1,2542 @@
+{
+ "categories": [
+  {
+   "id": "women",
+   "name": {
+    "en": "Women",
+    "fr": "Femme"
+   }
+  },
+  {
+   "id": "men",
+   "name": {
+    "en": "Men",
+    "fr": "Homme"
+   }
+  },
+  {
+   "id": "his-hers",
+   "name": {
+    "en": "His & Hers",
+    "fr": "Pour lui et elle"
+   }
+  },
+  {
+   "id": "accessories",
+   "name": {
+    "en": "Accessories",
+    "fr": "Accessoires"
+   }
+  }
+ ],
+ "products": [
+  {
+   "slug": "adaeze-ankara-maxi",
+   "category": "women",
+   "name": {
+    "en": "Adaeze Ankara Maxi",
+    "fr": "Maxi Ankara Adaeze"
+   },
+   "price": 185,
+   "images": [
+    "https://images.pexels.com/photos/32289598/pexels-photo-32289598.jpeg"
+   ],
+   "description": {
+    "en": "A fitted ankara maxi with long sleeves and a clean column line, cut to move from day to evening.",
+    "fr": "Une maxi ankara ajustée à manches longues, à la ligne colonne nette, pensée du jour au soir."
+   },
+   "colour": {
+    "en": "Indigo & saffron",
+    "fr": "Indigo et safran"
+   },
+   "fabric": {
+    "en": "100% cotton wax print",
+    "fr": "Wax 100 % coton"
+   },
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL"
+   ],
+   "tags": [],
+   "featured": true,
+   "new": true,
+   "alt": {
+    "en": "Model wearing the Adaeze Ankara Maxi",
+    "fr": "Mannequin portant Maxi Ankara Adaeze"
+   },
+   "collection": "heritage",
+   "type": "dress"
+  },
+  {
+   "slug": "teal-lace-kaba",
+   "category": "women",
+   "name": {
+    "en": "Teal Lace Kaba & Gele",
+    "fr": "Kaba en dentelle sarcelle & gele"
+   },
+   "price": 240,
+   "images": [
+    "https://images.pexels.com/photos/34417794/pexels-photo-34417794.jpeg"
+   ],
+   "description": {
+    "en": "A full-length lace kaba with its matching gele: ceremony-ready from head to hem.",
+    "fr": "Un kaba long en dentelle et son gele assorti : prêt pour la cérémonie, de la tête aux pieds."
+   },
+   "colour": {
+    "en": "Teal",
+    "fr": "Sarcelle"
+   },
+   "fabric": {
+    "en": "Cord lace with satin lining",
+    "fr": "Dentelle cordée, doublure satin"
+   },
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL"
+   ],
+   "tags": [],
+   "featured": true,
+   "alt": {
+    "en": "Model wearing the Teal Lace Kaba & Gele",
+    "fr": "Mannequin portant Kaba en dentelle sarcelle & gele"
+   },
+   "collection": "heritage",
+   "type": "outfit"
+  },
+  {
+   "slug": "nneka-ruffle-sleeve-dress",
+   "category": "women",
+   "name": {
+    "en": "Nneka Ruffle-Sleeve Dress",
+    "fr": "Robe Nneka à manches volantées"
+   },
+   "price": 165,
+   "images": [
+    "https://images.pexels.com/photos/7616577/pexels-photo-7616577.jpeg"
+   ],
+   "description": {
+    "en": "Statement ruffle sleeves on a fitted bodice, in a bright tropical wax print.",
+    "fr": "Des manches volantées spectaculaires sur un buste ajusté, dans un wax tropical éclatant."
+   },
+   "colour": {
+    "en": "Lime & fuchsia",
+    "fr": "Citron vert et fuchsia"
+   },
+   "fabric": {
+    "en": "100% cotton wax print",
+    "fr": "Wax 100 % coton"
+   },
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL"
+   ],
+   "tags": [],
+   "compareAt": 210,
+   "alt": {
+    "en": "Model wearing the Nneka Ruffle-Sleeve Dress",
+    "fr": "Mannequin portant Robe Nneka à manches volantées"
+   },
+   "collection": "heritage",
+   "type": "dress"
+  },
+  {
+   "slug": "ifeoma-bell-sleeve-gown",
+   "category": "women",
+   "name": {
+    "en": "Ifeoma Bell-Sleeve Gown",
+    "fr": "Robe Ifeoma à manches cloche"
+   },
+   "price": 210,
+   "images": [
+    "https://images.pexels.com/photos/37616473/pexels-photo-37616473.jpeg"
+   ],
+   "description": {
+    "en": "Dramatic bell sleeves and a sweeping skirt: a gown made for the dance floor.",
+    "fr": "Des manches cloche spectaculaires et une jupe ample : une robe faite pour la piste de danse."
+   },
+   "colour": {
+    "en": "Rust & ivory",
+    "fr": "Rouille et ivoire"
+   },
+   "fabric": {
+    "en": "100% cotton wax print",
+    "fr": "Wax 100 % coton"
+   },
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL"
+   ],
+   "tags": [],
+   "new": true,
+   "alt": {
+    "en": "Model wearing the Ifeoma Bell-Sleeve Gown",
+    "fr": "Mannequin portant Robe Ifeoma à manches cloche"
+   },
+   "collection": "heritage",
+   "type": "gown"
+  },
+  {
+   "slug": "kemi-slit-gown",
+   "category": "women",
+   "name": {
+    "en": "Kemi Off-Shoulder Slit Gown",
+    "fr": "Robe Kemi épaules nues fendue"
+   },
+   "price": 175,
+   "images": [
+    "https://images.pexels.com/photos/30235258/pexels-photo-30235258.jpeg"
+   ],
+   "description": {
+    "en": "Off-shoulder neckline, figure-skimming fit and a high front slit.",
+    "fr": "Encolure épaules nues, coupe près du corps et fente haute devant."
+   },
+   "colour": {
+    "en": "Cobalt print",
+    "fr": "Imprimé cobalt"
+   },
+   "fabric": {
+    "en": "100% cotton wax print",
+    "fr": "Wax 100 % coton"
+   },
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL"
+   ],
+   "tags": [],
+   "alt": {
+    "en": "Model wearing the Kemi Off-Shoulder Slit Gown",
+    "fr": "Mannequin portant Robe Kemi épaules nues fendue"
+   },
+   "collection": "heritage",
+   "type": "gown"
+  },
+  {
+   "slug": "coral-cape-gown",
+   "category": "women",
+   "name": {
+    "en": "Coral Cape Ankara Gown",
+    "fr": "Robe Ankara à cape corail"
+   },
+   "price": 230,
+   "images": [
+    "https://images.pexels.com/photos/32200980/pexels-photo-32200980.jpeg"
+   ],
+   "description": {
+    "en": "An ankara gown finished with a sheer coral cape that floats as you walk.",
+    "fr": "Une robe ankara terminée par une cape corail transparente qui flotte à chaque pas."
+   },
+   "colour": {
+    "en": "Coral & blue",
+    "fr": "Corail et bleu"
+   },
+   "fabric": {
+    "en": "100% cotton wax print",
+    "fr": "Wax 100 % coton"
+   },
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL"
+   ],
+   "tags": [],
+   "featured": true,
+   "alt": {
+    "en": "Model wearing the Coral Cape Ankara Gown",
+    "fr": "Mannequin portant Robe Ankara à cape corail"
+   },
+   "collection": "heritage",
+   "type": "gown"
+  },
+  {
+   "slug": "amethyst-puff-sleeve-midi",
+   "category": "women",
+   "name": {
+    "en": "Amethyst Puff-Sleeve Midi",
+    "fr": "Midi Améthyste à manches bouffantes"
+   },
+   "price": 160,
+   "images": [
+    "https://images.pexels.com/photos/34323418/pexels-photo-34323418.jpeg"
+   ],
+   "description": {
+    "en": "Soft puff sleeves and a fitted waist on a deep purple print.",
+    "fr": "Manches bouffantes et taille ajustée sur un imprimé violet profond."
+   },
+   "colour": {
+    "en": "Amethyst",
+    "fr": "Améthyste"
+   },
+   "fabric": {
+    "en": "100% cotton wax print",
+    "fr": "Wax 100 % coton"
+   },
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL"
+   ],
+   "tags": [],
+   "compareAt": 195,
+   "alt": {
+    "en": "Model wearing the Amethyst Puff-Sleeve Midi",
+    "fr": "Mannequin portant Midi Améthyste à manches bouffantes"
+   },
+   "collection": "heritage",
+   "type": "dress"
+  },
+  {
+   "slug": "zuri-peplum-set",
+   "category": "women",
+   "name": {
+    "en": "Zuri Peplum Skirt Set",
+    "fr": "Ensemble jupe péplum Zuri"
+   },
+   "price": 195,
+   "images": [
+    "https://images.pexels.com/photos/18250133/pexels-photo-18250133.jpeg"
+   ],
+   "description": {
+    "en": "A structured peplum top with a matching pencil skirt. Two pieces, endless ways to wear them.",
+    "fr": "Un haut péplum structuré et sa jupe crayon assortie. Deux pièces, mille façons de les porter."
+   },
+   "colour": {
+    "en": "Emerald",
+    "fr": "Émeraude"
+   },
+   "fabric": {
+    "en": "100% cotton wax print",
+    "fr": "Wax 100 % coton"
+   },
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL"
+   ],
+   "tags": [],
+   "new": true,
+   "alt": {
+    "en": "Model wearing the Zuri Peplum Skirt Set",
+    "fr": "Mannequin portant Ensemble jupe péplum Zuri"
+   },
+   "collection": "heritage",
+   "type": "outfit"
+  },
+  {
+   "slug": "folake-flare-sleeve-maxi",
+   "category": "women",
+   "name": {
+    "en": "Folake Flare-Sleeve Maxi",
+    "fr": "Maxi Folake à manches évasées"
+   },
+   "price": 220,
+   "images": [
+    "https://images.pexels.com/photos/30088728/pexels-photo-30088728.jpeg"
+   ],
+   "description": {
+    "en": "A body-sculpting maxi with flared sleeves and a fishtail hem.",
+    "fr": "Une maxi sculptante aux manches évasées et à l'ourlet sirène."
+   },
+   "colour": {
+    "en": "Swirl print",
+    "fr": "Imprimé spirale"
+   },
+   "fabric": {
+    "en": "100% cotton wax print",
+    "fr": "Wax 100 % coton"
+   },
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL"
+   ],
+   "tags": [],
+   "featured": true,
+   "alt": {
+    "en": "Model wearing the Folake Flare-Sleeve Maxi",
+    "fr": "Mannequin portant Maxi Folake à manches évasées"
+   },
+   "collection": "heritage",
+   "type": "gown"
+  },
+  {
+   "slug": "sade-off-shoulder-mini",
+   "category": "women",
+   "name": {
+    "en": "Sade Off-Shoulder Mini",
+    "fr": "Mini Sade épaules nues"
+   },
+   "price": 140,
+   "images": [
+    "https://images.pexels.com/photos/20660459/pexels-photo-20660459.jpeg"
+   ],
+   "description": {
+    "en": "A playful off-shoulder mini with a cinched waist.",
+    "fr": "Une mini épaules nues espiègle, à la taille marquée."
+   },
+   "colour": {
+    "en": "Ochre print",
+    "fr": "Imprimé ocre"
+   },
+   "fabric": {
+    "en": "100% cotton wax print",
+    "fr": "Wax 100 % coton"
+   },
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL"
+   ],
+   "tags": [],
+   "alt": {
+    "en": "Model wearing the Sade Off-Shoulder Mini",
+    "fr": "Mannequin portant Mini Sade épaules nues"
+   },
+   "collection": "heritage",
+   "type": "dress"
+  },
+  {
+   "slug": "halima-wrap-maxi",
+   "category": "women",
+   "name": {
+    "en": "Halima Wrap Maxi",
+    "fr": "Maxi portefeuille Halima"
+   },
+   "price": 190,
+   "images": [
+    "https://images.pexels.com/photos/943469/pexels-photo-943469.jpeg"
+   ],
+   "description": {
+    "en": "A wrap-front maxi with long sleeves in a bold bloom print.",
+    "fr": "Une maxi portefeuille à manches longues dans un imprimé floral audacieux."
+   },
+   "colour": {
+    "en": "Blue bloom",
+    "fr": "Fleur bleue"
+   },
+   "fabric": {
+    "en": "100% cotton wax print",
+    "fr": "Wax 100 % coton"
+   },
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL"
+   ],
+   "tags": [],
+   "alt": {
+    "en": "Model wearing the Halima Wrap Maxi",
+    "fr": "Mannequin portant Maxi portefeuille Halima"
+   },
+   "collection": "heritage",
+   "type": "dress"
+  },
+  {
+   "slug": "ama-ruffle-hem-dress",
+   "category": "women",
+   "name": {
+    "en": "Ama Ruffle-Hem Dress",
+    "fr": "Robe Ama à ourlet volanté"
+   },
+   "price": 150,
+   "images": [
+    "https://images.pexels.com/photos/16940699/pexels-photo-16940699.jpeg"
+   ],
+   "description": {
+    "en": "Fitted through the body, finished with a ruffled hem and short ruffle sleeves.",
+    "fr": "Ajustée au corps, terminée par un ourlet et des mancherons volantés."
+   },
+   "colour": {
+    "en": "Sky blue print",
+    "fr": "Imprimé bleu ciel"
+   },
+   "fabric": {
+    "en": "100% cotton wax print",
+    "fr": "Wax 100 % coton"
+   },
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL"
+   ],
+   "tags": [],
+   "alt": {
+    "en": "Model wearing the Ama Ruffle-Hem Dress",
+    "fr": "Mannequin portant Robe Ama à ourlet volanté"
+   },
+   "collection": "heritage",
+   "type": "dress"
+  },
+  {
+   "slug": "ruby-kaftan-abaya",
+   "category": "women",
+   "name": {
+    "en": "Ruby Kaftan Abaya",
+    "fr": "Abaya caftan Rubis"
+   },
+   "price": 245,
+   "images": [
+    "https://images.pexels.com/photos/18958578/pexels-photo-18958578.jpeg"
+   ],
+   "description": {
+    "en": "A flowing kaftan abaya in deep ruby with a contrast trim.",
+    "fr": "Une abaya caftan fluide rubis profond, à liseré contrasté."
+   },
+   "colour": {
+    "en": "Ruby",
+    "fr": "Rubis"
+   },
+   "fabric": {
+    "en": "Fluid satin",
+    "fr": "Satin fluide"
+   },
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL"
+   ],
+   "tags": [],
+   "featured": true,
+   "alt": {
+    "en": "Model wearing the Ruby Kaftan Abaya",
+    "fr": "Mannequin portant Abaya caftan Rubis"
+   },
+   "collection": "heritage",
+   "type": "kaftan"
+  },
+  {
+   "slug": "royal-purple-boubou",
+   "category": "women",
+   "name": {
+    "en": "Royal Purple Boubou",
+    "fr": "Boubou violet royal"
+   },
+   "price": 260,
+   "images": [
+    "https://images.pexels.com/photos/33807640/pexels-photo-33807640.jpeg"
+   ],
+   "description": {
+    "en": "A generous boubou with hand-painted motifs: regal, airy and comfortable.",
+    "fr": "Un boubou généreux aux motifs peints à la main : majestueux, léger et confortable."
+   },
+   "colour": {
+    "en": "Royal purple",
+    "fr": "Violet royal"
+   },
+   "fabric": {
+    "en": "Fluid satin",
+    "fr": "Satin fluide"
+   },
+   "sizes": [
+    "One size"
+   ],
+   "tags": [],
+   "alt": {
+    "en": "Model wearing the Royal Purple Boubou",
+    "fr": "Mannequin portant Boubou violet royal"
+   },
+   "collection": "heritage",
+   "type": "kaftan"
+  },
+  {
+   "slug": "cobalt-embroidered-boubou",
+   "category": "women",
+   "name": {
+    "en": "Cobalt Embroidered Boubou",
+    "fr": "Boubou brodé cobalt"
+   },
+   "price": 230,
+   "images": [
+    "https://images.pexels.com/photos/16169342/pexels-photo-16169342.jpeg"
+   ],
+   "description": {
+    "en": "Wide, graceful and finished with tone-on-tone embroidery at the neckline.",
+    "fr": "Ample, gracieux, et terminé par une broderie ton sur ton à l'encolure."
+   },
+   "colour": {
+    "en": "Cobalt",
+    "fr": "Cobalt"
+   },
+   "fabric": {
+    "en": "Brocade with hand-finished embroidery",
+    "fr": "Brocart, broderies finies à la main"
+   },
+   "sizes": [
+    "One size"
+   ],
+   "tags": [],
+   "new": true,
+   "alt": {
+    "en": "Model wearing the Cobalt Embroidered Boubou",
+    "fr": "Mannequin portant Boubou brodé cobalt"
+   },
+   "collection": "heritage",
+   "type": "kaftan"
+  },
+  {
+   "slug": "noir-evening-gown",
+   "category": "women",
+   "name": {
+    "en": "Noir Evening Gown",
+    "fr": "Robe du soir Noir"
+   },
+   "price": 280,
+   "images": [
+    "https://images.pexels.com/photos/35003787/pexels-photo-35003787.jpeg"
+   ],
+   "description": {
+    "en": "A black evening gown with a sculpted bodice and a full, floor-length skirt.",
+    "fr": "Une robe du soir noire au buste sculpté et à la jupe longue et ample."
+   },
+   "colour": {
+    "en": "Black",
+    "fr": "Noir"
+   },
+   "fabric": {
+    "en": "Stretch crepe",
+    "fr": "Crêpe extensible"
+   },
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL"
+   ],
+   "tags": [],
+   "featured": true,
+   "alt": {
+    "en": "Model wearing the Noir Evening Gown",
+    "fr": "Mannequin portant Robe du soir Noir"
+   },
+   "collection": "evening",
+   "type": "gown"
+  },
+  {
+   "slug": "ivory-draped-gown",
+   "category": "women",
+   "name": {
+    "en": "Ivory Draped Gown",
+    "fr": "Robe drapée Ivoire"
+   },
+   "price": 320,
+   "images": [
+    "https://images.pexels.com/photos/35515745/pexels-photo-35515745.jpeg"
+   ],
+   "description": {
+    "en": "Fluid drapes and a cape sleeve in soft ivory: for the moments you will remember.",
+    "fr": "Des drapés fluides et une manche cape ivoire : pour les moments inoubliables."
+   },
+   "colour": {
+    "en": "Ivory",
+    "fr": "Ivoire"
+   },
+   "fabric": {
+    "en": "Silk-touch satin",
+    "fr": "Satin toucher soie"
+   },
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL"
+   ],
+   "tags": [],
+   "new": true,
+   "alt": {
+    "en": "Model wearing the Ivory Draped Gown",
+    "fr": "Mannequin portant Robe drapée Ivoire"
+   },
+   "collection": "evening",
+   "type": "gown"
+  },
+  {
+   "slug": "kente-column-gown",
+   "category": "women",
+   "name": {
+    "en": "Kente Column Gown",
+    "fr": "Robe colonne Kente"
+   },
+   "price": 295,
+   "images": [
+    "https://images.pexels.com/photos/7856728/pexels-photo-7856728.jpeg"
+   ],
+   "description": {
+    "en": "A column gown cut from woven kente-style cloth with a fitted silhouette.",
+    "fr": "Une robe colonne taillée dans un tissu tissé style kente, à la silhouette ajustée."
+   },
+   "colour": {
+    "en": "Kente",
+    "fr": "Kente"
+   },
+   "fabric": {
+    "en": "Woven cotton",
+    "fr": "Coton tissé"
+   },
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL"
+   ],
+   "tags": [],
+   "alt": {
+    "en": "Model wearing the Kente Column Gown",
+    "fr": "Mannequin portant Robe colonne Kente"
+   },
+   "collection": "heritage",
+   "type": "gown"
+  },
+  {
+   "slug": "onyx-slit-gown",
+   "category": "women",
+   "name": {
+    "en": "Onyx Halter Slit Gown",
+    "fr": "Robe Onyx dos-nu fendue"
+   },
+   "price": 245,
+   "images": [
+    "https://images.pexels.com/photos/40675561/pexels-photo-40675561.jpeg"
+   ],
+   "description": {
+    "en": "A halter-neck gown in black with a daring side slit.",
+    "fr": "Une robe noire dos-nu à la fente audacieuse."
+   },
+   "colour": {
+    "en": "Black",
+    "fr": "Noir"
+   },
+   "fabric": {
+    "en": "Stretch crepe",
+    "fr": "Crêpe extensible"
+   },
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL"
+   ],
+   "tags": [],
+   "compareAt": 290,
+   "alt": {
+    "en": "Model wearing the Onyx Halter Slit Gown",
+    "fr": "Mannequin portant Robe Onyx dos-nu fendue"
+   },
+   "collection": "evening",
+   "type": "gown"
+  },
+  {
+   "slug": "turkish-kaftan",
+   "category": "men",
+   "name": {
+    "en": "Emelie.J Turkish Kaftan",
+    "fr": "Caftan turc Emelie.J"
+   },
+   "price": 200,
+   "images": [
+    "https://images.pexels.com/photos/19320006/pexels-photo-19320006.jpeg"
+   ],
+   "description": {
+    "en": "Our signature men's kaftan: a relaxed Turkish cut with embroidered detailing at the chest and cuffs.",
+    "fr": "Notre caftan homme signature : une coupe turque décontractée, brodée à la poitrine et aux poignets."
+   },
+   "colour": {
+    "en": "Cream",
+    "fr": "Crème"
+   },
+   "fabric": {
+    "en": "Brocade with hand-finished embroidery",
+    "fr": "Brocart, broderies finies à la main"
+   },
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL"
+   ],
+   "tags": [],
+   "featured": true,
+   "new": true,
+   "alt": {
+    "en": "Model wearing the Emelie.J Turkish Kaftan",
+    "fr": "Mannequin portant Caftan turc Emelie.J"
+   },
+   "collection": "heritage",
+   "type": "kaftan"
+  },
+  {
+   "slug": "olive-kaftan-set",
+   "category": "men",
+   "name": {
+    "en": "Olive Kaftan Set",
+    "fr": "Ensemble caftan olive"
+   },
+   "price": 170,
+   "images": [
+    "https://images.pexels.com/photos/39634272/pexels-photo-39634272.jpeg"
+   ],
+   "description": {
+    "en": "A tailored kaftan top and matching trousers in a muted olive.",
+    "fr": "Un caftan ajusté et son pantalon assorti, dans un olive doux."
+   },
+   "colour": {
+    "en": "Olive",
+    "fr": "Olive"
+   },
+   "fabric": {
+    "en": "Linen blend",
+    "fr": "Lin mélangé"
+   },
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL"
+   ],
+   "tags": [],
+   "alt": {
+    "en": "Model wearing the Olive Kaftan Set",
+    "fr": "Mannequin portant Ensemble caftan olive"
+   },
+   "collection": "heritage",
+   "type": "outfit"
+  },
+  {
+   "slug": "sky-agbada",
+   "category": "men",
+   "name": {
+    "en": "Sky Agbada",
+    "fr": "Agbada Ciel"
+   },
+   "price": 340,
+   "images": [
+    "https://images.pexels.com/photos/36834295/pexels-photo-36834295.jpeg"
+   ],
+   "description": {
+    "en": "A three-piece agbada in luminous sky blue, with embroidered inner kaftan.",
+    "fr": "Un agbada trois pièces bleu ciel lumineux, caftan intérieur brodé."
+   },
+   "colour": {
+    "en": "Sky blue",
+    "fr": "Bleu ciel"
+   },
+   "fabric": {
+    "en": "Brocade with hand-finished embroidery",
+    "fr": "Brocart, broderies finies à la main"
+   },
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL"
+   ],
+   "tags": [],
+   "featured": true,
+   "alt": {
+    "en": "Model wearing the Sky Agbada",
+    "fr": "Mannequin portant Agbada Ciel"
+   },
+   "collection": "heritage",
+   "type": "agbada"
+  },
+  {
+   "slug": "onyx-agbada",
+   "category": "men",
+   "name": {
+    "en": "Onyx Agbada",
+    "fr": "Agbada Onyx"
+   },
+   "price": 360,
+   "images": [
+    "https://images.pexels.com/photos/36029409/pexels-photo-36029409.jpeg",
+    "https://images.pexels.com/photos/36029405/pexels-photo-36029405.jpeg"
+   ],
+   "description": {
+    "en": "A black three-piece agbada with tonal embroidery: commanding and timeless.",
+    "fr": "Un agbada trois pièces noir, broderie ton sur ton : imposant et intemporel."
+   },
+   "colour": {
+    "en": "Black",
+    "fr": "Noir"
+   },
+   "fabric": {
+    "en": "Brocade with hand-finished embroidery",
+    "fr": "Brocart, broderies finies à la main"
+   },
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL"
+   ],
+   "tags": [],
+   "featured": true,
+   "alt": {
+    "en": "Model wearing the Onyx Agbada",
+    "fr": "Mannequin portant Agbada Onyx"
+   },
+   "collection": "heritage",
+   "type": "agbada"
+  },
+  {
+   "slug": "midnight-kaftan",
+   "category": "men",
+   "name": {
+    "en": "Midnight Kaftan",
+    "fr": "Caftan Minuit"
+   },
+   "price": 165,
+   "images": [
+    "https://images.pexels.com/photos/38188436/pexels-photo-38188436.jpeg"
+   ],
+   "description": {
+    "en": "A clean, floor-length kaftan in deep midnight blue.",
+    "fr": "Un caftan long et épuré, bleu minuit profond."
+   },
+   "colour": {
+    "en": "Midnight blue",
+    "fr": "Bleu minuit"
+   },
+   "fabric": {
+    "en": "Linen blend",
+    "fr": "Lin mélangé"
+   },
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL"
+   ],
+   "tags": [],
+   "new": true,
+   "alt": {
+    "en": "Model wearing the Midnight Kaftan",
+    "fr": "Mannequin portant Caftan Minuit"
+   },
+   "collection": "heritage",
+   "type": "kaftan"
+  },
+  {
+   "slug": "blush-senator-set",
+   "category": "men",
+   "name": {
+    "en": "Blush Senator Set",
+    "fr": "Ensemble senator Blush"
+   },
+   "price": 180,
+   "images": [
+    "https://images.pexels.com/photos/33242998/pexels-photo-33242998.jpeg"
+   ],
+   "description": {
+    "en": "A senator top and trousers in soft blush, with a matching cap.",
+    "fr": "Un haut senator et son pantalon rose poudré, avec la toque assortie."
+   },
+   "colour": {
+    "en": "Blush",
+    "fr": "Rose poudré"
+   },
+   "fabric": {
+    "en": "Linen blend",
+    "fr": "Lin mélangé"
+   },
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL"
+   ],
+   "tags": [],
+   "alt": {
+    "en": "Model wearing the Blush Senator Set",
+    "fr": "Mannequin portant Ensemble senator Blush"
+   },
+   "collection": "heritage",
+   "type": "outfit"
+  },
+  {
+   "slug": "mocha-senator-set",
+   "category": "men",
+   "name": {
+    "en": "Mocha Senator Set",
+    "fr": "Ensemble senator Moka"
+   },
+   "price": 180,
+   "images": [
+    "https://images.pexels.com/photos/36673255/pexels-photo-36673255.jpeg"
+   ],
+   "description": {
+    "en": "A rich mocha senator set with contrast placket.",
+    "fr": "Un ensemble senator moka à patte contrastée."
+   },
+   "colour": {
+    "en": "Mocha",
+    "fr": "Moka"
+   },
+   "fabric": {
+    "en": "Linen blend",
+    "fr": "Lin mélangé"
+   },
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL"
+   ],
+   "tags": [],
+   "compareAt": 220,
+   "alt": {
+    "en": "Model wearing the Mocha Senator Set",
+    "fr": "Mannequin portant Ensemble senator Moka"
+   },
+   "collection": "heritage",
+   "type": "outfit"
+  },
+  {
+   "slug": "royal-stripe-agbada",
+   "category": "men",
+   "name": {
+    "en": "Royal Stripe Agbada",
+    "fr": "Agbada rayé royal"
+   },
+   "price": 380,
+   "images": [
+    "https://images.pexels.com/photos/37320670/pexels-photo-37320670.jpeg",
+    "https://images.pexels.com/photos/37283114/pexels-photo-37283114.jpeg"
+   ],
+   "description": {
+    "en": "Hand-woven stripes in royal blue and magenta: an agbada for the big day.",
+    "fr": "Des rayures tissées à la main bleu royal et magenta : un agbada pour le grand jour."
+   },
+   "colour": {
+    "en": "Royal stripe",
+    "fr": "Rayé royal"
+   },
+   "fabric": {
+    "en": "Hand-woven aso-oke",
+    "fr": "Aso-oke tissé main"
+   },
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL"
+   ],
+   "tags": [],
+   "featured": true,
+   "alt": {
+    "en": "Model wearing the Royal Stripe Agbada",
+    "fr": "Mannequin portant Agbada rayé royal"
+   },
+   "collection": "heritage",
+   "type": "agbada"
+  },
+  {
+   "slug": "emerald-senator",
+   "category": "men",
+   "name": {
+    "en": "Emerald Senator",
+    "fr": "Senator Émeraude"
+   },
+   "price": 175,
+   "images": [
+    "https://images.pexels.com/photos/33044977/pexels-photo-33044977.jpeg"
+   ],
+   "description": {
+    "en": "An emerald senator with gold buttons and a tailored fit.",
+    "fr": "Un senator émeraude aux boutons dorés, coupe ajustée."
+   },
+   "colour": {
+    "en": "Emerald",
+    "fr": "Émeraude"
+   },
+   "fabric": {
+    "en": "Linen blend",
+    "fr": "Lin mélangé"
+   },
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL"
+   ],
+   "tags": [],
+   "alt": {
+    "en": "Model wearing the Emerald Senator",
+    "fr": "Mannequin portant Senator Émeraude"
+   },
+   "collection": "heritage",
+   "type": "outfit"
+  },
+  {
+   "slug": "peach-gold-agbada",
+   "category": "men",
+   "name": {
+    "en": "Peach & Gold Agbada",
+    "fr": "Agbada pêche et or"
+   },
+   "price": 390,
+   "images": [
+    "https://images.pexels.com/photos/34974193/pexels-photo-34974193.jpeg",
+    "https://images.pexels.com/photos/34974189/pexels-photo-34974189.jpeg",
+    "https://images.pexels.com/photos/34974190/pexels-photo-34974190.jpeg"
+   ],
+   "description": {
+    "en": "A peach agbada with gold embroidery, shown from every angle.",
+    "fr": "Un agbada pêche brodé or, sous tous les angles."
+   },
+   "colour": {
+    "en": "Peach & gold",
+    "fr": "Pêche et or"
+   },
+   "fabric": {
+    "en": "Brocade with hand-finished embroidery",
+    "fr": "Brocart, broderies finies à la main"
+   },
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL"
+   ],
+   "tags": [],
+   "featured": true,
+   "new": true,
+   "alt": {
+    "en": "Model wearing the Peach & Gold Agbada",
+    "fr": "Mannequin portant Agbada pêche et or"
+   },
+   "collection": "heritage",
+   "type": "agbada"
+  },
+  {
+   "slug": "wine-embroidered-agbada",
+   "category": "men",
+   "name": {
+    "en": "Wine Embroidered Agbada",
+    "fr": "Agbada brodé lie-de-vin"
+   },
+   "price": 360,
+   "images": [
+    "https://images.pexels.com/photos/34550150/pexels-photo-34550150.jpeg"
+   ],
+   "description": {
+    "en": "Deep wine with tone-on-tone embroidery and a matching cap.",
+    "fr": "Lie-de-vin profond, broderie ton sur ton et toque assortie."
+   },
+   "colour": {
+    "en": "Wine",
+    "fr": "Lie-de-vin"
+   },
+   "fabric": {
+    "en": "Brocade with hand-finished embroidery",
+    "fr": "Brocart, broderies finies à la main"
+   },
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL"
+   ],
+   "tags": [],
+   "alt": {
+    "en": "Model wearing the Wine Embroidered Agbada",
+    "fr": "Mannequin portant Agbada brodé lie-de-vin"
+   },
+   "collection": "heritage",
+   "type": "agbada"
+  },
+  {
+   "slug": "azure-agbada",
+   "category": "men",
+   "name": {
+    "en": "Azure Agbada",
+    "fr": "Agbada Azur"
+   },
+   "price": 370,
+   "images": [
+    "https://images.pexels.com/photos/35100573/pexels-photo-35100573.jpeg"
+   ],
+   "description": {
+    "en": "A crisp azure agbada with silver-thread embroidery.",
+    "fr": "Un agbada azur éclatant brodé de fil argent."
+   },
+   "colour": {
+    "en": "Azure",
+    "fr": "Azur"
+   },
+   "fabric": {
+    "en": "Brocade with hand-finished embroidery",
+    "fr": "Brocart, broderies finies à la main"
+   },
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL"
+   ],
+   "tags": [],
+   "alt": {
+    "en": "Model wearing the Azure Agbada",
+    "fr": "Mannequin portant Agbada Azur"
+   },
+   "collection": "heritage",
+   "type": "agbada"
+  },
+  {
+   "slug": "navy-embroidered-kaftan",
+   "category": "men",
+   "name": {
+    "en": "Navy Embroidered Kaftan",
+    "fr": "Caftan brodé marine"
+   },
+   "price": 220,
+   "images": [
+    "https://images.pexels.com/photos/6109557/pexels-photo-6109557.jpeg"
+   ],
+   "description": {
+    "en": "A navy kaftan with bold white embroidery at the chest.",
+    "fr": "Un caftan marine à large broderie blanche sur la poitrine."
+   },
+   "colour": {
+    "en": "Navy",
+    "fr": "Marine"
+   },
+   "fabric": {
+    "en": "Brocade with hand-finished embroidery",
+    "fr": "Brocart, broderies finies à la main"
+   },
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL"
+   ],
+   "tags": [],
+   "alt": {
+    "en": "Model wearing the Navy Embroidered Kaftan",
+    "fr": "Mannequin portant Caftan brodé marine"
+   },
+   "collection": "heritage",
+   "type": "kaftan"
+  },
+  {
+   "slug": "ivory-grand-agbada",
+   "category": "men",
+   "name": {
+    "en": "Ivory Grand Agbada",
+    "fr": "Grand agbada Ivoire"
+   },
+   "price": 420,
+   "images": [
+    "https://images.pexels.com/photos/36445251/pexels-photo-36445251.jpeg"
+   ],
+   "description": {
+    "en": "Our most ceremonial piece: a grand agbada in ivory with hand-finished embroidery.",
+    "fr": "Notre pièce la plus cérémonielle : un grand agbada ivoire aux broderies finies à la main."
+   },
+   "colour": {
+    "en": "Ivory",
+    "fr": "Ivoire"
+   },
+   "fabric": {
+    "en": "Brocade with hand-finished embroidery",
+    "fr": "Brocart, broderies finies à la main"
+   },
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL"
+   ],
+   "tags": [],
+   "featured": true,
+   "alt": {
+    "en": "Model wearing the Ivory Grand Agbada",
+    "fr": "Mannequin portant Grand agbada Ivoire"
+   },
+   "collection": "heritage",
+   "type": "agbada"
+  },
+  {
+   "slug": "royal-blue-agbada",
+   "category": "men",
+   "name": {
+    "en": "Royal Blue Agbada",
+    "fr": "Agbada bleu royal"
+   },
+   "price": 380,
+   "images": [
+    "https://images.pexels.com/photos/37335109/pexels-photo-37335109.jpeg",
+    "https://images.pexels.com/photos/37335113/pexels-photo-37335113.jpeg"
+   ],
+   "description": {
+    "en": "Royal blue and violet stripes on a flowing three-piece agbada.",
+    "fr": "Rayures bleu royal et violet sur un agbada trois pièces fluide."
+   },
+   "colour": {
+    "en": "Royal blue",
+    "fr": "Bleu royal"
+   },
+   "fabric": {
+    "en": "Hand-woven aso-oke",
+    "fr": "Aso-oke tissé main"
+   },
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL"
+   ],
+   "tags": [],
+   "alt": {
+    "en": "Model wearing the Royal Blue Agbada",
+    "fr": "Mannequin portant Agbada bleu royal"
+   },
+   "collection": "heritage",
+   "type": "agbada"
+  },
+  {
+   "slug": "classic-dashiki",
+   "category": "men",
+   "name": {
+    "en": "Classic Dashiki Shirt",
+    "fr": "Chemise dashiki classique"
+   },
+   "price": 85,
+   "images": [
+    "https://images.pexels.com/photos/6192562/pexels-photo-6192562.jpeg"
+   ],
+   "description": {
+    "en": "The iconic dashiki print on a relaxed shirt.",
+    "fr": "L'imprimé dashiki iconique sur une chemise décontractée."
+   },
+   "colour": {
+    "en": "Royal blue",
+    "fr": "Bleu royal"
+   },
+   "fabric": {
+    "en": "Cotton",
+    "fr": "Coton"
+   },
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL"
+   ],
+   "tags": [],
+   "compareAt": 110,
+   "alt": {
+    "en": "Model wearing the Classic Dashiki Shirt",
+    "fr": "Mannequin portant Chemise dashiki classique"
+   },
+   "collection": "heritage",
+   "type": "shirt"
+  },
+  {
+   "slug": "red-dashiki",
+   "category": "men",
+   "name": {
+    "en": "Red Dashiki Shirt",
+    "fr": "Chemise dashiki rouge"
+   },
+   "price": 85,
+   "images": [
+    "https://images.pexels.com/photos/8470538/pexels-photo-8470538.jpeg"
+   ],
+   "description": {
+    "en": "A bright red dashiki with the classic neckline motif.",
+    "fr": "Un dashiki rouge vif au motif d'encolure classique."
+   },
+   "colour": {
+    "en": "Red",
+    "fr": "Rouge"
+   },
+   "fabric": {
+    "en": "Cotton",
+    "fr": "Coton"
+   },
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL"
+   ],
+   "tags": [],
+   "alt": {
+    "en": "Model wearing the Red Dashiki Shirt",
+    "fr": "Mannequin portant Chemise dashiki rouge"
+   },
+   "collection": "heritage",
+   "type": "shirt"
+  },
+  {
+   "slug": "white-linen-two-piece",
+   "category": "men",
+   "name": {
+    "en": "White Linen Two-Piece",
+    "fr": "Deux-pièces en lin blanc"
+   },
+   "price": 150,
+   "images": [
+    "https://images.pexels.com/photos/29824682/pexels-photo-29824682.jpeg"
+   ],
+   "description": {
+    "en": "A crisp white two-piece with subtle embroidery: made for summer.",
+    "fr": "Un deux-pièces blanc éclatant à broderie discrète : fait pour l'été."
+   },
+   "colour": {
+    "en": "White",
+    "fr": "Blanc"
+   },
+   "fabric": {
+    "en": "Linen blend",
+    "fr": "Lin mélangé"
+   },
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL"
+   ],
+   "tags": [],
+   "new": true,
+   "alt": {
+    "en": "Model wearing the White Linen Two-Piece",
+    "fr": "Mannequin portant Deux-pièces en lin blanc"
+   },
+   "collection": "classic",
+   "type": "outfit"
+  },
+  {
+   "slug": "leopard-tuxedo-jacket",
+   "category": "men",
+   "name": {
+    "en": "Print Tuxedo Jacket",
+    "fr": "Veste de smoking imprimée"
+   },
+   "price": 260,
+   "images": [
+    "https://images.pexels.com/photos/39684245/pexels-photo-39684245.jpeg"
+   ],
+   "description": {
+    "en": "An ankara-print tuxedo jacket with black satin lapels.",
+    "fr": "Une veste de smoking en imprimé ankara, revers en satin noir."
+   },
+   "colour": {
+    "en": "Amber print",
+    "fr": "Imprimé ambre"
+   },
+   "fabric": {
+    "en": "100% cotton wax print",
+    "fr": "Wax 100 % coton"
+   },
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL"
+   ],
+   "tags": [],
+   "featured": true,
+   "alt": {
+    "en": "Model wearing the Print Tuxedo Jacket",
+    "fr": "Mannequin portant Veste de smoking imprimée"
+   },
+   "collection": "classic",
+   "type": "suit"
+  },
+  {
+   "slug": "azure-his-hers",
+   "category": "his-hers",
+   "name": {
+    "en": "Azure His & Hers Set",
+    "fr": "Ensemble Azur pour lui et elle"
+   },
+   "price": 520,
+   "images": [
+    "https://images.pexels.com/photos/33810981/pexels-photo-33810981.jpeg"
+   ],
+   "description": {
+    "en": "A matching couple set in azure print: a dress for her, a senator for him.",
+    "fr": "Un ensemble de couple assorti en imprimé azur : une robe pour elle, un senator pour lui."
+   },
+   "colour": {
+    "en": "Azure print",
+    "fr": "Imprimé azur"
+   },
+   "fabric": {
+    "en": "100% cotton wax print",
+    "fr": "Wax 100 % coton"
+   },
+   "sizes": [
+    "XS/S",
+    "S/M",
+    "M/L",
+    "L/XL",
+    "XL/2XL"
+   ],
+   "tags": [],
+   "alt": {
+    "en": "Model wearing the Azure His & Hers Set",
+    "fr": "Mannequin portant Ensemble Azur pour lui et elle"
+   },
+   "collection": "heritage",
+   "type": "outfit"
+  },
+  {
+   "slug": "tangerine-his-hers",
+   "category": "his-hers",
+   "name": {
+    "en": "Tangerine His & Hers Set",
+    "fr": "Ensemble Mandarine pour lui et elle"
+   },
+   "price": 480,
+   "images": [
+    "https://images.pexels.com/photos/35495937/pexels-photo-35495937.jpeg"
+   ],
+   "description": {
+    "en": "Tangerine for her, navy embroidery for him: coordinated, never identical.",
+    "fr": "Mandarine pour elle, broderie marine pour lui : coordonnés, jamais identiques."
+   },
+   "colour": {
+    "en": "Tangerine & navy",
+    "fr": "Mandarine et marine"
+   },
+   "fabric": {
+    "en": "Brocade with hand-finished embroidery",
+    "fr": "Brocart, broderies finies à la main"
+   },
+   "sizes": [
+    "XS/S",
+    "S/M",
+    "M/L",
+    "L/XL",
+    "XL/2XL"
+   ],
+   "tags": [],
+   "alt": {
+    "en": "Model wearing the Tangerine His & Hers Set",
+    "fr": "Mannequin portant Ensemble Mandarine pour lui et elle"
+   },
+   "collection": "heritage",
+   "type": "outfit"
+  },
+  {
+   "slug": "heritage-his-hers",
+   "category": "his-hers",
+   "name": {
+    "en": "Heritage His & Hers Set",
+    "fr": "Ensemble Héritage pour lui et elle"
+   },
+   "price": 460,
+   "images": [
+    "https://images.pexels.com/photos/6193436/pexels-photo-6193436.jpeg"
+   ],
+   "description": {
+    "en": "Matching heritage prints with a head wrap for her and a cap for him.",
+    "fr": "Imprimés héritage assortis, avec foulard pour elle et toque pour lui."
+   },
+   "colour": {
+    "en": "Heritage print",
+    "fr": "Imprimé héritage"
+   },
+   "fabric": {
+    "en": "100% cotton wax print",
+    "fr": "Wax 100 % coton"
+   },
+   "sizes": [
+    "XS/S",
+    "S/M",
+    "M/L",
+    "L/XL",
+    "XL/2XL"
+   ],
+   "tags": [],
+   "alt": {
+    "en": "Model wearing the Heritage His & Hers Set",
+    "fr": "Mannequin portant Ensemble Héritage pour lui et elle"
+   },
+   "collection": "heritage",
+   "type": "outfit"
+  },
+  {
+   "slug": "ruby-gele",
+   "category": "accessories",
+   "name": {
+    "en": "Ruby Gele Head Wrap",
+    "fr": "Foulard gele Rubis"
+   },
+   "price": 55,
+   "images": [
+    "https://images.pexels.com/photos/39153194/pexels-photo-39153194.jpeg"
+   ],
+   "description": {
+    "en": "A structured gele in ruby red, ready to tie.",
+    "fr": "Un gele structuré rouge rubis, prêt à nouer."
+   },
+   "colour": {
+    "en": "Ruby",
+    "fr": "Rubis"
+   },
+   "fabric": {
+    "en": "Aso-oke",
+    "fr": "Aso-oke"
+   },
+   "sizes": [
+    "One size"
+   ],
+   "tags": [],
+   "alt": {
+    "en": "Model wearing the Ruby Gele Head Wrap",
+    "fr": "Mannequin portant Foulard gele Rubis"
+   },
+   "collection": "heritage",
+   "type": "headwrap"
+  },
+  {
+   "slug": "violet-silk-wrap",
+   "category": "accessories",
+   "name": {
+    "en": "Violet Silk Head Wrap",
+    "fr": "Foulard soie violet"
+   },
+   "price": 55,
+   "images": [
+    "https://images.pexels.com/photos/18859471/pexels-photo-18859471.jpeg"
+   ],
+   "description": {
+    "en": "A lustrous violet head wrap with a soft drape.",
+    "fr": "Un foulard violet lumineux au tombé souple."
+   },
+   "colour": {
+    "en": "Violet",
+    "fr": "Violet"
+   },
+   "fabric": {
+    "en": "Silk-touch satin",
+    "fr": "Satin toucher soie"
+   },
+   "sizes": [
+    "One size"
+   ],
+   "tags": [],
+   "new": true,
+   "alt": {
+    "en": "Model wearing the Violet Silk Head Wrap",
+    "fr": "Mannequin portant Foulard soie violet"
+   },
+   "collection": "heritage",
+   "type": "headwrap"
+  },
+  {
+   "slug": "tropic-print-wrap",
+   "category": "accessories",
+   "name": {
+    "en": "Tropic Print Head Wrap",
+    "fr": "Foulard imprimé Tropique"
+   },
+   "price": 45,
+   "images": [
+    "https://images.pexels.com/photos/2420555/pexels-photo-2420555.jpeg"
+   ],
+   "description": {
+    "en": "A vivid wax-print head wrap in teal and gold.",
+    "fr": "Un foulard en wax éclatant, sarcelle et or."
+   },
+   "colour": {
+    "en": "Teal & gold",
+    "fr": "Sarcelle et or"
+   },
+   "fabric": {
+    "en": "100% cotton wax print",
+    "fr": "Wax 100 % coton"
+   },
+   "sizes": [
+    "One size"
+   ],
+   "tags": [],
+   "alt": {
+    "en": "Model wearing the Tropic Print Head Wrap",
+    "fr": "Mannequin portant Foulard imprimé Tropique"
+   },
+   "collection": "heritage",
+   "type": "headwrap"
+  },
+  {
+   "slug": "crimson-print-wrap",
+   "category": "accessories",
+   "name": {
+    "en": "Crimson Print Head Wrap",
+    "fr": "Foulard imprimé Cramoisi"
+   },
+   "price": 45,
+   "images": [
+    "https://images.pexels.com/photos/35273614/pexels-photo-35273614.jpeg"
+   ],
+   "description": {
+    "en": "A crimson wax-print wrap that pairs with any look.",
+    "fr": "Un foulard en wax cramoisi qui accompagne toutes les tenues."
+   },
+   "colour": {
+    "en": "Crimson",
+    "fr": "Cramoisi"
+   },
+   "fabric": {
+    "en": "100% cotton wax print",
+    "fr": "Wax 100 % coton"
+   },
+   "sizes": [
+    "One size"
+   ],
+   "tags": [],
+   "alt": {
+    "en": "Model wearing the Crimson Print Head Wrap",
+    "fr": "Mannequin portant Foulard imprimé Cramoisi"
+   },
+   "collection": "heritage",
+   "type": "headwrap"
+  },
+  {
+   "slug": "caramel-tailored-suit",
+   "category": "men",
+   "collection": "classic",
+   "name": {
+    "en": "Caramel Tailored Suit",
+    "fr": "Costume ajusté Caramel"
+   },
+   "price": 480,
+   "images": [
+    "https://images.pexels.com/photos/32798926/pexels-photo-32798926.jpeg",
+    "https://images.pexels.com/photos/32798902/pexels-photo-32798902.jpeg",
+    "https://images.pexels.com/photos/32798923/pexels-photo-32798923.jpeg"
+   ],
+   "description": {
+    "en": "A two-piece suit in warm caramel, cut slim with peak lapels.",
+    "fr": "Un costume deux pièces caramel chaud, coupe près du corps et revers en pointe."
+   },
+   "colour": {
+    "en": "Caramel",
+    "fr": "Caramel"
+   },
+   "fabric": {
+    "en": "Wool blend",
+    "fr": "Laine mélangée"
+   },
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL"
+   ],
+   "tags": [],
+   "alt": {
+    "en": "Model wearing the Caramel Tailored Suit",
+    "fr": "Mannequin portant Costume ajusté Caramel"
+   },
+   "featured": true,
+   "new": true,
+   "type": "suit"
+  },
+  {
+   "slug": "charcoal-business-suit",
+   "category": "men",
+   "collection": "classic",
+   "name": {
+    "en": "Charcoal Business Suit",
+    "fr": "Costume d'affaires Anthracite"
+   },
+   "price": 450,
+   "images": [
+    "https://images.pexels.com/photos/8425379/pexels-photo-8425379.jpeg"
+   ],
+   "description": {
+    "en": "A sharp charcoal suit for the boardroom and beyond.",
+    "fr": "Un costume anthracite impeccable, au bureau comme ailleurs."
+   },
+   "colour": {
+    "en": "Charcoal",
+    "fr": "Anthracite"
+   },
+   "fabric": {
+    "en": "Wool blend",
+    "fr": "Laine mélangée"
+   },
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL"
+   ],
+   "tags": [],
+   "alt": {
+    "en": "Model wearing the Charcoal Business Suit",
+    "fr": "Mannequin portant Costume d'affaires Anthracite"
+   },
+   "type": "suit"
+  },
+  {
+   "slug": "midnight-three-piece",
+   "category": "men",
+   "collection": "classic",
+   "name": {
+    "en": "Midnight Three-Piece Suit",
+    "fr": "Costume trois pièces Minuit"
+   },
+   "price": 520,
+   "images": [
+    "https://images.pexels.com/photos/18016183/pexels-photo-18016183.jpeg"
+   ],
+   "description": {
+    "en": "Jacket, waistcoat and trousers in midnight: the classic, perfected.",
+    "fr": "Veste, gilet et pantalon minuit : le classique, sublimé."
+   },
+   "colour": {
+    "en": "Midnight",
+    "fr": "Minuit"
+   },
+   "fabric": {
+    "en": "Wool blend",
+    "fr": "Laine mélangée"
+   },
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL"
+   ],
+   "tags": [],
+   "alt": {
+    "en": "Model wearing the Midnight Three-Piece Suit",
+    "fr": "Mannequin portant Costume trois pièces Minuit"
+   },
+   "featured": true,
+   "type": "suit"
+  },
+  {
+   "slug": "emerald-statement-suit",
+   "category": "men",
+   "collection": "classic",
+   "name": {
+    "en": "Emerald Statement Suit",
+    "fr": "Costume Émeraude"
+   },
+   "price": 460,
+   "images": [
+    "https://images.pexels.com/photos/10305606/pexels-photo-10305606.jpeg"
+   ],
+   "description": {
+    "en": "A bold emerald suit that owns every room.",
+    "fr": "Un costume émeraude audacieux qui ne passe pas inaperçu."
+   },
+   "colour": {
+    "en": "Emerald",
+    "fr": "Émeraude"
+   },
+   "fabric": {
+    "en": "Wool blend",
+    "fr": "Laine mélangée"
+   },
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL"
+   ],
+   "tags": [],
+   "alt": {
+    "en": "Model wearing the Emerald Statement Suit",
+    "fr": "Mannequin portant Costume Émeraude"
+   },
+   "new": true,
+   "type": "suit"
+  },
+  {
+   "slug": "tan-city-suit",
+   "category": "men",
+   "collection": "classic",
+   "name": {
+    "en": "Tan City Suit",
+    "fr": "Costume urbain Fauve"
+   },
+   "price": 430,
+   "images": [
+    "https://images.pexels.com/photos/18327464/pexels-photo-18327464.jpeg"
+   ],
+   "description": {
+    "en": "A relaxed tan suit with a soft shoulder.",
+    "fr": "Un costume fauve décontracté, épaule souple."
+   },
+   "colour": {
+    "en": "Tan",
+    "fr": "Fauve"
+   },
+   "fabric": {
+    "en": "Wool blend",
+    "fr": "Laine mélangée"
+   },
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL"
+   ],
+   "tags": [],
+   "alt": {
+    "en": "Model wearing the Tan City Suit",
+    "fr": "Mannequin portant Costume urbain Fauve"
+   },
+   "compareAt": 520,
+   "type": "suit"
+  },
+  {
+   "slug": "atelier-black-tie",
+   "category": "men",
+   "collection": "evening",
+   "name": {
+    "en": "Atelier Black Tie",
+    "fr": "Smoking Atelier"
+   },
+   "price": 540,
+   "images": [
+    "https://images.pexels.com/photos/6765061/pexels-photo-6765061.jpeg"
+   ],
+   "description": {
+    "en": "A black-tie suit with satin details, tailored for the evening.",
+    "fr": "Un smoking aux détails satinés, taillé pour le soir."
+   },
+   "colour": {
+    "en": "Black",
+    "fr": "Noir"
+   },
+   "fabric": {
+    "en": "Wool blend",
+    "fr": "Laine mélangée"
+   },
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL"
+   ],
+   "tags": [],
+   "alt": {
+    "en": "Model wearing the Atelier Black Tie",
+    "fr": "Mannequin portant Smoking Atelier"
+   },
+   "featured": true,
+   "type": "suit"
+  },
+  {
+   "slug": "obsidian-column-gown",
+   "category": "women",
+   "collection": "evening",
+   "name": {
+    "en": "Obsidian Column Gown",
+    "fr": "Robe colonne Obsidienne"
+   },
+   "price": 310,
+   "images": [
+    "https://images.pexels.com/photos/8134676/pexels-photo-8134676.jpeg"
+   ],
+   "description": {
+    "en": "A sleek black column gown with a sculpted neckline.",
+    "fr": "Une robe colonne noire épurée à l'encolure sculptée."
+   },
+   "colour": {
+    "en": "Black",
+    "fr": "Noir"
+   },
+   "fabric": {
+    "en": "Stretch crepe",
+    "fr": "Crêpe extensible"
+   },
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL"
+   ],
+   "tags": [],
+   "alt": {
+    "en": "Model wearing the Obsidian Column Gown",
+    "fr": "Mannequin portant Robe colonne Obsidienne"
+   },
+   "featured": true,
+   "new": true,
+   "type": "gown"
+  },
+  {
+   "slug": "velvet-night-gown",
+   "category": "women",
+   "collection": "evening",
+   "name": {
+    "en": "Velvet Night Gown",
+    "fr": "Robe Nuit de velours"
+   },
+   "price": 340,
+   "images": [
+    "https://images.pexels.com/photos/33782083/pexels-photo-33782083.jpeg",
+    "https://images.pexels.com/photos/33782082/pexels-photo-33782082.jpeg"
+   ],
+   "description": {
+    "en": "A figure-sculpting black gown made for evenings that matter.",
+    "fr": "Une robe noire sculptante, faite pour les grandes soirées."
+   },
+   "colour": {
+    "en": "Black",
+    "fr": "Noir"
+   },
+   "fabric": {
+    "en": "Stretch velvet",
+    "fr": "Velours extensible"
+   },
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL"
+   ],
+   "tags": [],
+   "alt": {
+    "en": "Model wearing the Velvet Night Gown",
+    "fr": "Mannequin portant Robe Nuit de velours"
+   },
+   "type": "gown"
+  },
+  {
+   "slug": "cafe-noir-dress",
+   "category": "women",
+   "collection": "classic",
+   "name": {
+    "en": "Café Noir Dress",
+    "fr": "Robe Café Noir"
+   },
+   "price": 210,
+   "images": [
+    "https://images.pexels.com/photos/41123019/pexels-photo-41123019.jpeg"
+   ],
+   "description": {
+    "en": "A refined black dress that goes from lunch to late.",
+    "fr": "Une robe noire raffinée, du déjeuner jusqu'au bout de la nuit."
+   },
+   "colour": {
+    "en": "Black",
+    "fr": "Noir"
+   },
+   "fabric": {
+    "en": "Stretch crepe",
+    "fr": "Crêpe extensible"
+   },
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL"
+   ],
+   "tags": [],
+   "alt": {
+    "en": "Model wearing the Café Noir Dress",
+    "fr": "Mannequin portant Robe Café Noir"
+   },
+   "type": "dress"
+  },
+  {
+   "slug": "garden-party-dress",
+   "category": "women",
+   "collection": "classic",
+   "name": {
+    "en": "Garden Party Dress",
+    "fr": "Robe Garden Party"
+   },
+   "price": 195,
+   "images": [
+    "https://images.pexels.com/photos/29476248/pexels-photo-29476248.jpeg"
+   ],
+   "description": {
+    "en": "A classic black dress with a fitted bodice and a graceful skirt.",
+    "fr": "Une petite robe noire classique au buste ajusté et à la jupe gracieuse."
+   },
+   "colour": {
+    "en": "Black",
+    "fr": "Noir"
+   },
+   "fabric": {
+    "en": "Stretch crepe",
+    "fr": "Crêpe extensible"
+   },
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL"
+   ],
+   "tags": [],
+   "alt": {
+    "en": "Model wearing the Garden Party Dress",
+    "fr": "Mannequin portant Robe Garden Party"
+   },
+   "compareAt": 240,
+   "type": "dress"
+  },
+  {
+   "slug": "ebony-sleek-dress",
+   "category": "women",
+   "collection": "classic",
+   "name": {
+    "en": "Ebony Sleek Dress",
+    "fr": "Robe Ébène épurée"
+   },
+   "price": 230,
+   "images": [
+    "https://images.pexels.com/photos/11506021/pexels-photo-11506021.jpeg"
+   ],
+   "description": {
+    "en": "Clean lines, a fitted cut and quiet confidence.",
+    "fr": "Des lignes nettes, une coupe ajustée, une élégance tranquille."
+   },
+   "colour": {
+    "en": "Black",
+    "fr": "Noir"
+   },
+   "fabric": {
+    "en": "Stretch crepe",
+    "fr": "Crêpe extensible"
+   },
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL"
+   ],
+   "tags": [],
+   "alt": {
+    "en": "Model wearing the Ebony Sleek Dress",
+    "fr": "Mannequin portant Robe Ébène épurée"
+   },
+   "new": true,
+   "type": "dress"
+  },
+  {
+   "slug": "maison-noir-couture",
+   "category": "women",
+   "collection": "vip",
+   "type": "gown",
+   "name": {
+    "en": "Maison Noir Couture Gown",
+    "fr": "Robe couture Maison Noir"
+   },
+   "price": 890,
+   "images": [
+    "https://images.pexels.com/photos/29487233/pexels-photo-29487233.jpeg"
+   ],
+   "description": {
+    "en": "Our red-carpet black gown: a sculpted bodice, a floor-sweeping skirt and hand-finished details. Made to order to your measurements.",
+    "fr": "Notre robe noire tapis rouge : buste sculpté, jupe longue et finitions à la main. Réalisée sur commande à vos mesures."
+   },
+   "colour": {
+    "en": "Black",
+    "fr": "Noir"
+   },
+   "fabric": {
+    "en": "Couture silk satin, fully lined",
+    "fr": "Satin de soie couture, entièrement doublé"
+   },
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "Made to measure"
+   ],
+   "madeToOrder": true,
+   "featured": true,
+   "tags": [],
+   "alt": {
+    "en": "Model wearing the Maison Noir Couture Gown",
+    "fr": "Mannequin portant la Robe couture Maison Noir"
+   }
+  },
+  {
+   "slug": "lumiere-draped-couture",
+   "category": "women",
+   "collection": "vip",
+   "type": "gown",
+   "name": {
+    "en": "Lumière Draped Couture Gown",
+    "fr": "Robe couture drapée Lumière"
+   },
+   "price": 950,
+   "images": [
+    "https://images.pexels.com/photos/36448862/pexels-photo-36448862.jpeg"
+   ],
+   "description": {
+    "en": "Liquid drapes that catch the light. A VIP gown cut and fitted for you alone.",
+    "fr": "Des drapés fluides qui captent la lumière. Une robe VIP coupée et ajustée pour vous seule."
+   },
+   "colour": {
+    "en": "Pearl",
+    "fr": "Perle"
+   },
+   "fabric": {
+    "en": "Couture silk satin, fully lined",
+    "fr": "Satin de soie couture, entièrement doublé"
+   },
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "Made to measure"
+   ],
+   "madeToOrder": true,
+   "featured": true,
+   "tags": [],
+   "alt": {
+    "en": "Model wearing the Lumière Draped Couture Gown",
+    "fr": "Mannequin portant la Robe couture drapée Lumière"
+   }
+  },
+  {
+   "slug": "reine-ivory-couture",
+   "category": "women",
+   "collection": "vip",
+   "type": "gown",
+   "name": {
+    "en": "Reine Ivory Couture Gown",
+    "fr": "Robe couture Reine Ivoire"
+   },
+   "price": 1150,
+   "images": [
+    "https://images.pexels.com/photos/35515745/pexels-photo-35515745.jpeg"
+   ],
+   "description": {
+    "en": "Our most exclusive piece: an ivory couture gown with a cape sleeve, for brides, galas and once-in-a-lifetime nights.",
+    "fr": "Notre pièce la plus exclusive : une robe couture ivoire à manche cape, pour mariées, galas et nuits uniques."
+   },
+   "colour": {
+    "en": "Ivory",
+    "fr": "Ivoire"
+   },
+   "fabric": {
+    "en": "Couture silk satin, fully lined",
+    "fr": "Satin de soie couture, entièrement doublé"
+   },
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "Made to measure"
+   ],
+   "madeToOrder": true,
+   "featured": true,
+   "tags": [],
+   "alt": {
+    "en": "Model wearing the Reine Ivory Couture Gown",
+    "fr": "Mannequin portant la Robe couture Reine Ivoire"
+   }
+  }
+ ],
+ "editorial": {
+  "hero": "https://images.pexels.com/photos/10698019/pexels-photo-10698019.jpeg",
+  "heroAlt": {
+   "en": "Woman in a flowing striped kaftan",
+   "fr": "Femme en caftan rayé fluide"
+  },
+  "her": "https://images.pexels.com/photos/41057722/pexels-photo-41057722.jpeg",
+  "herAlt": {
+   "en": "Woman in a patterned head wrap and robe",
+   "fr": "Femme en foulard et robe à motifs"
+  },
+  "him": "https://images.pexels.com/photos/36834295/pexels-photo-36834295.jpeg",
+  "himAlt": {
+   "en": "Man in a sky-blue agbada",
+   "fr": "Homme en agbada bleu ciel"
+  },
+  "lookbook": [
+   "https://images.pexels.com/photos/20145326/pexels-photo-20145326.jpeg",
+   "https://images.pexels.com/photos/41057743/pexels-photo-41057743.jpeg",
+   "https://images.pexels.com/photos/4256284/pexels-photo-4256284.jpeg",
+   "https://images.pexels.com/photos/36448862/pexels-photo-36448862.jpeg",
+   "https://images.pexels.com/photos/29487233/pexels-photo-29487233.jpeg",
+   "https://images.pexels.com/photos/30088728/pexels-photo-30088728.jpeg",
+   "https://images.pexels.com/photos/18958581/pexels-photo-18958581.jpeg",
+   "https://images.pexels.com/photos/37036211/pexels-photo-37036211.jpeg",
+   "https://images.pexels.com/photos/31914904/pexels-photo-31914904.jpeg",
+   "https://images.pexels.com/photos/34667380/pexels-photo-34667380.jpeg",
+   "https://images.pexels.com/photos/7856728/pexels-photo-7856728.jpeg",
+   "https://images.pexels.com/photos/34974189/pexels-photo-34974189.jpeg"
+  ]
+ },
+ "collections": [
+  {
+   "id": "vip",
+   "name": {
+    "en": "VIP Couture",
+    "fr": "Couture VIP"
+   },
+   "text": {
+    "en": "Red-carpet gowns made to order, fitted to your measurements.",
+    "fr": "Des robes tapis rouge réalisées sur commande, ajustées à vos mesures."
+   }
+  },
+  {
+   "id": "heritage",
+   "name": {
+    "en": "Heritage",
+    "fr": "Héritage"
+   },
+   "text": {
+    "en": "Ankara, lace, aso-oke and embroidered agbada: heritage pieces with a modern cut.",
+    "fr": "Ankara, dentelle, aso-oke et agbada brodés : des pièces héritage à la coupe moderne."
+   }
+  },
+  {
+   "id": "classic",
+   "name": {
+    "en": "Classic",
+    "fr": "Classique"
+   },
+   "text": {
+    "en": "Tailored suits and timeless dresses, made to last.",
+    "fr": "Costumes ajustés et robes intemporelles, faits pour durer."
+   }
+  },
+  {
+   "id": "evening",
+   "name": {
+    "en": "Evening",
+    "fr": "Soirée"
+   },
+   "text": {
+    "en": "Gowns and black tie for the nights you will remember.",
+    "fr": "Robes longues et smokings pour les soirées inoubliables."
+   }
+  }
+ ],
+ "types": [
+  {
+   "id": "dress",
+   "name": {
+    "en": "Dresses",
+    "fr": "Robes"
+   }
+  },
+  {
+   "id": "gown",
+   "name": {
+    "en": "Gowns",
+    "fr": "Robes longues"
+   }
+  },
+  {
+   "id": "outfit",
+   "name": {
+    "en": "Outfits & sets",
+    "fr": "Tenues et ensembles"
+   }
+  },
+  {
+   "id": "kaftan",
+   "name": {
+    "en": "Kaftans & boubous",
+    "fr": "Caftans et boubous"
+   }
+  },
+  {
+   "id": "agbada",
+   "name": {
+    "en": "Agbada",
+    "fr": "Agbada"
+   }
+  },
+  {
+   "id": "suit",
+   "name": {
+    "en": "Suits & tailoring",
+    "fr": "Costumes et tailleurs"
+   }
+  },
+  {
+   "id": "shirt",
+   "name": {
+    "en": "Shirts",
+    "fr": "Chemises"
+   }
+  },
+  {
+   "id": "headwrap",
+   "name": {
+    "en": "Head wraps",
+    "fr": "Foulards"
+   }
+  }
+ ]
+}

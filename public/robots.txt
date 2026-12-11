@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /cart
+Disallow: /fr/panier
+Disallow: /checkout/
+Disallow: /fr/commande/
+Disallow: /api/

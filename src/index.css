@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body { @apply bg-linen font-sans text-ink antialiased; font-size: 16px; }
+  h1, h2, h3 { @apply font-display font-normal; letter-spacing: -0.01em; }
+  ::selection { background: #9E4426; color: #F3EEE7; }
+  :focus-visible { outline: 2px solid #9E4426; outline-offset: 3px; }
+  img { color: transparent; }
+}
+
+@layer components {
+  .wrap { @apply mx-auto w-full max-w-[1440px] px-5 md:px-10; }
+  .label { @apply text-[0.72rem] font-medium uppercase tracking-label; }
+  .btn { @apply inline-flex min-h-[52px] items-center justify-center gap-2.5 px-8 text-[0.8rem] font-medium uppercase tracking-[0.18em] transition-all duration-300 disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-ink { @apply btn bg-ink text-linen hover:bg-kola; }
+  .btn-kola { @apply btn bg-kola text-linen hover:bg-kola-deep; }
+  .btn-line { @apply btn border border-ink text-ink hover:bg-ink hover:text-linen; }
+  .btn-ghost { @apply btn border border-linen/70 text-linen hover:bg-linen hover:text-ink; }
+  .link-u { @apply relative inline-block; }
+  .link-u::after { content: ''; @apply absolute -bottom-0.5 left-0 h-px w-full origin-right scale-x-0 bg-current transition-transform duration-500; }
+  .link-u:hover::after, .link-u[aria-current='page']::after { @apply origin-left scale-x-100; }
+  .field { @apply w-full border border-linen-line bg-transparent px-4 py-3.5 text-base outline-none transition-colors placeholder:text-ink-soft/70 focus:border-ink; }
+  .chip { @apply inline-flex min-h-[44px] min-w-[52px] items-center justify-center border px-3 text-sm transition-colors; }
+}
+
+/* page entrance: fill-mode backwards so no transform stays on <main> (it would trap fixed overlays) */
+@keyframes page-in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+.page-in { animation: page-in .6s cubic-bezier(.2,.7,.2,1) backwards; }
+
+/* reveal: hidden state is only added by JS (src/lib/reveal.ts) */
+.reveal-ready { opacity: 0; transform: translateY(24px); }
+.reveal-ready.is-in { opacity: 1; transform: none; transition: opacity 1s cubic-bezier(.2,.7,.2,1), transform 1s cubic-bezier(.2,.7,.2,1); }
+[data-reveal-delay="1"].is-in { transition-delay: .1s } [data-reveal-delay="2"].is-in { transition-delay: .2s } [data-reveal-delay="3"].is-in { transition-delay: .3s }
+
+/* announcement ticker + runway marquee */
+@keyframes marquee { to { transform: translateX(-50%); } }
+.marquee { display: flex; width: max-content; animation: marquee 38s linear infinite; }
+.marquee-wrap:hover .marquee { animation-play-state: paused; }
+
+/* signature: the "E" monogram draws itself in kola, then fills */
+@keyframes draw { from { stroke-dashoffset: 1; fill-opacity: 0; } 70% { stroke-dashoffset: 0; fill-opacity: 0; } to { stroke-dashoffset: 0; fill-opacity: 1; } }
+.monogram-draw path { stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw 3.2s cubic-bezier(.6,.1,.2,1) .3s forwards; }
+
+/* product card: second picture fades in on hover; quick-add rises */
+.card-media img + img { position: absolute; inset: 0; opacity: 0; transition: opacity .7s ease, transform 1.6s cubic-bezier(.2,.7,.2,1); }
+.card:hover .card-media img + img { opacity: 1; }
+.card-media img:first-child { transition: transform 1.6s cubic-bezier(.2,.7,.2,1); }
+.card:hover .card-media img:first-child { transform: scale(1.04); }
+.quick { transform: translateY(100%); transition: transform .45s cubic-bezier(.2,.7,.2,1); }
+.card:hover .quick, .card:focus-within .quick { transform: none; }
+
+/* drawers */
+@keyframes slide-in { from { transform: translateX(100%); } to { transform: none; } }
+@keyframes slide-in-left { from { transform: translateX(-100%); } to { transform: none; } }
+@keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }
+.drawer { animation: slide-in .5s cubic-bezier(.2,.7,.2,1) backwards; }
+.drawer-left { animation: slide-in-left .5s cubic-bezier(.2,.7,.2,1) backwards; }
+.scrim { animation: fade-in .4s ease backwards; }
+
+/* hero picture: slow Ken Burns */
+@keyframes slow-zoom { from { transform: scale(1.08); } to { transform: scale(1); } }
+.slow-zoom { animation: slow-zoom 9s cubic-bezier(.2,.7,.2,1) both; }
+
+.no-scrollbar { scrollbar-width: none; } .no-scrollbar::-webkit-scrollbar { display: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+  .monogram-draw path { stroke-dashoffset: 0; fill-opacity: 1; }
+}
