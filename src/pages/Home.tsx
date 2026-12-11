@@ -71,19 +71,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ── Runway ribbon ── */}
-      <div className="marquee-wrap overflow-hidden border-b border-linen-line bg-linen py-5" aria-hidden="true">
-        <div className="marquee">
-          {[0, 1].map((r) => (
-            <div key={r} className="flex shrink-0 items-center">
-              {[L('VIP Couture', 'Couture VIP'), 'Agbada', 'Ankara', L('Evening gowns', 'Robes de soirée'), L('Tailored suits', 'Costumes ajustés'), L('Kaftans', 'Caftans'), L('Lace', 'Dentelle'), L('His & Hers', 'Pour lui et elle'), L('Made to measure', 'Sur mesure')].map((w) => (
-                <span key={w + r} className="flex items-center px-6 font-display text-3xl italic md:text-4xl">{w}<span className="ml-12 text-kola">✦</span></span>
-              ))}
-            </div>
-          ))}
-        </div>
-      </div>
-
       {/* ── New in ── */}
       <section className="wrap py-20 md:py-28" aria-labelledby="new-h">
         <div className="mb-10 flex items-end justify-between gap-6">
