@@ -1,0 +1,52 @@
+name: Preview on GitHub Pages - Emelie.j
+
+# Free preview at https://jacquesmofa.github.io/Emelie.j/ (hidden from Google).
+# Online payment is off here (GitHub Pages has no server): "Secure checkout" offers the email order instead.
+# Once the real site is live on Cloudflare: Settings > Pages > Unpublish site, and delete this file.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Build under /Emelie.j/
+        env:
+          BASE_PATH: /Emelie.j/
+        run: npm run build
+      - name: Preview only (hidden from search engines, page fallback)
+        run: |
+          printf 'User-agent: *\nDisallow: /\n' > out/robots.txt
+          for f in $(find out -name '*.html'); do sed -i 's#<head>#<head><meta name="robots" content="noindex, nofollow">#' "$f"; done
+          cp out/index.html out/404.html
+          touch out/.nojekyll
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: out
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
