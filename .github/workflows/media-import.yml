@@ -1,0 +1,22 @@
+name: Bring pictures into the repository
+on:
+  push:
+    branches: [media-import]
+permissions:
+  contents: write
+jobs:
+  import:
+    if: "!contains(github.event.head_commit.message, '[done]')"
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm i --no-save --no-package-lock sharp@0.34 && (which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg))
+      - run: node import.mjs
+      - run: |
+          git config user.name "Jacques Mofa"
+          git config user.email "245858745+jacquesmofa@users.noreply.github.com"
+          git add -f public report.json
+          git commit -qm "Pictures brought in [done]" && git push origin HEAD:media-import
