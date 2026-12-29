@@ -8,10 +8,10 @@ import ProductCard from '../components/ProductCard';
 import { Monogram } from '../components/Logo';
 
 const COLLECTION_IMG: Record<string, string> = {
-  vip: 'https://images.pexels.com/photos/29487233/pexels-photo-29487233.jpeg',
-  heritage: 'https://images.pexels.com/photos/30088728/pexels-photo-30088728.jpeg',
-  classic: 'https://images.pexels.com/photos/32798926/pexels-photo-32798926.jpeg',
-  evening: 'https://images.pexels.com/photos/8134676/pexels-photo-8134676.jpeg',
+  vip: '/media/photos/stock-29487233.webp',
+  heritage: '/media/photos/stock-30088728.webp',
+  classic: '/media/photos/stock-32798926.webp',
+  evening: '/media/photos/stock-8134676.webp',
 };
 
 /** Horizontal rail of products with arrow buttons (swipe on phones). */
@@ -126,7 +126,7 @@ export default function Home() {
       {/* ── His & Hers ── */}
       <section className="relative overflow-hidden bg-ink text-linen" aria-labelledby="hh-h">
         <div className="grid md:grid-cols-2">
-          <Img src="https://images.pexels.com/photos/33810981/pexels-photo-33810981.jpeg" alt={L('Couple in matching blue print outfits', 'Couple en tenues assorties imprimé bleu')} width={1100} sizes="(min-width:768px) 50vw, 100vw" className="aspect-[4/5] h-full w-full object-cover md:aspect-auto" />
+          <Img src="/media/photos/stock-33810981.webp" alt={L('Couple in matching blue print outfits', 'Couple en tenues assorties imprimé bleu')} width={1100} sizes="(min-width:768px) 50vw, 100vw" className="aspect-[4/5] h-full w-full object-cover md:aspect-auto" />
           <div className="flex flex-col justify-center px-6 py-16 md:px-16">
             <p className="label text-kola-soft">{L('For two', 'À deux')}</p>
             <h2 id="hh-h" className="mt-4 text-5xl leading-[1] md:text-7xl">{L('His & Hers.', 'Pour lui et elle.')}<br /><em className="text-linen/70">{L('Coordinated, never identical.', 'Coordonnés, jamais identiques.')}</em></h2>

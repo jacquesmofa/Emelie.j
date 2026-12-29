@@ -29,6 +29,7 @@ seo.pages.push(...catalogPages(root, seo));
 const site = seo.site;
 // Share pictures must be 1200 x 630: Cloudinary crops on the fly; Pexels too (its own resize options).
 const shareImage = (u) =>
+  /^\/media\/photos\/.+\.webp$/.test(u) ? u.replace('/media/photos/', '/media/share/').replace(/\.webp$/, '.jpg') :
   /res\.cloudinary\.com/.test(u) ? u.replace('/image/upload/', '/image/upload/c_fill,g_auto,w_1200,h_630,q_auto,f_jpg/')
   : /images\.pexels\.com/.test(u) ? u.split('?')[0] + '?auto=compress&cs=tinysrgb&fit=crop&w=1200&h=630'
   : u;

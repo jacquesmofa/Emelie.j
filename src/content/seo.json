@@ -44,7 +44,7 @@
    },
    "title": "Shop the collection | Emelie.j",
    "description": "Women, men, His & Hers and accessories: heritage prints, classic tailoring, evening gowns and VIP couture. Sizes XS to 4XL.",
-   "image": "https://images.pexels.com/photos/10698019/pexels-photo-10698019.jpeg"
+   "image": "/media/photos/stock-10698019.webp"
   },
   {
    "path": "/fr/boutique",
@@ -56,7 +56,7 @@
    },
    "title": "La boutique | Emelie.j",
    "description": "Femme, homme, pour lui et elle, accessoires : imprimés héritage, tailleur classique, robes du soir et couture VIP. Du XS au 4XL.",
-   "image": "https://images.pexels.com/photos/10698019/pexels-photo-10698019.jpeg"
+   "image": "/media/photos/stock-10698019.webp"
   },
   {
    "path": "/lookbook",
@@ -68,7 +68,7 @@
    },
    "title": "Lookbook | Emelie.j",
    "description": "The season edit from Emelie.j: heritage prints, classic tailoring and evening silhouettes.",
-   "image": "https://images.pexels.com/photos/29487233/pexels-photo-29487233.jpeg"
+   "image": "/media/photos/stock-29487233.webp"
   },
   {
    "path": "/fr/lookbook",
@@ -80,7 +80,7 @@
    },
    "title": "Lookbook | Emelie.j",
    "description": "L’édition de saison Emelie.j : imprimés héritage, tailleur classique et silhouettes du soir.",
-   "image": "https://images.pexels.com/photos/29487233/pexels-photo-29487233.jpeg"
+   "image": "/media/photos/stock-29487233.webp"
   },
   {
    "path": "/about",
